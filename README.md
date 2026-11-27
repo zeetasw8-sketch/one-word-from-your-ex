@@ -23,3 +23,9 @@ One word (7 characters): the word your ex would use to describe you.
 - `line.txt` — the entry, exactly as submitted.
 - `main.ts` — reads `line.txt`, checks the 24-character gate, writes
   `/output/entry.txt`.
+
+## Verification
+
+- `main.ts` run locally writes `/output/entry.txt` byte-for-byte from
+  `line.txt`: "Project", 7 characters, one word, no trailing newline.
+- Gate: 1-24 characters, UTF-8, not only whitespace — passes.
